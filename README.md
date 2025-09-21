@@ -4,7 +4,7 @@ This is a simple and responsive **Tribute Page** dedicated to Dr. A.P.J. Abdul K
 
 ## Demo
 
-You can view Dr. Kalam's Wikipedia page [here](https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam).
+You can view Dr. Kalam's (https://sandeep-saw1.github.io/Tribute-/)
 
 ## Features
 
@@ -23,4 +23,5 @@ You can view Dr. Kalam's Wikipedia page [here](https://en.wikipedia.org/wiki/A._
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/tribute-page.git
+   git clone https://github.com/sandeep-saw1/Tribute-.git
+
